@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "images": {
+    "VRChat_2025-12-13_00-12-13.397_2160x3840.png": {
+      "title": "pas mimir",
+      "url": ""
+    },
+    "VRChat_2025-12-13_00-25-28.196_3840x2160.png": {
+      "title": "a mimir",
+      "url": ""
+    }
+  },
+  "metadata": {
+    "hello": "world",
+    "max_atlas_size": 2048,
+    "padding": 0,
+    "max_image_size": 1024,
+    "fastload": true
+  }
+}
